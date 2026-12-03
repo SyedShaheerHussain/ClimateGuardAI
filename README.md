@@ -1,4 +1,4 @@
-# ClimateGuard AI
+# ClimateGuard AI IQRA
 
 Pakistan-focused climate risk **screening** and disaster-finance **simulation** demo.
 
